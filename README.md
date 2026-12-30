@@ -25,6 +25,7 @@
 
 **Frameworks and libraries**
 
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
@@ -44,7 +45,7 @@
 
 | Project | Description | Stack | Status |
 | --- | --- | --- | --- |
-| **Food Ordering App** | MCA mini project: a responsive food ordering website with a menu, cart, checkout and contact form | React, HTML/CSS/JS, MongoDB | In progress |
+| **[FoodieHub](https://github.com/Sanidhya-Nagdeve/foodiehub)** | Food delivery website: browse restaurants, cart, checkout, order tracking and an admin dashboard | PHP, Python (Flask), MongoDB | Working MVP |
 | **Small Data Analyzer** | Reads numbers or CSV files and calculates stats like average, min, max and totals, with sorting and simple charts | Python | Planned |
 | **[didactic-sniffle](https://github.com/Sanidhya-Nagdeve/didactic-sniffle)** | My learning repo for experiments and foundational software projects | Various | Ongoing |
 
